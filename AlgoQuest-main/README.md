@@ -276,13 +276,6 @@ copies of the Software.
 
 ---
 
-## 👨‍💻 Author
-
-**Hari Teja Patnala**
-- 🌐 GitHub: [@hariteja-01](https://github.com/hariteja-01)
-- 💼 LinkedIn: [Connect with me](https://linkedin.com/in/hari-teja-patnala)
-- 📧 Email: [Contact](mailto:patnalahariteja@gmail.com)
-- 🌍 Portfolio: [Visit my portfolio](https://app--hari-teja-patnala-portfolio-b08b17e9.base44.app/)
 
 ---
 
@@ -293,16 +286,6 @@ copies of the Software.
 - **Three.js Community** - 3D graphics capabilities
 - **Open Source Contributors** - All the amazing libraries used
 - **Educational Institutions** - Feedback and testing
-
----
-
-## 📊 Project Stats
-
-![GitHub repo size](https://img.shields.io/github/repo-size/hariteja-01/AlgoQuest)
-![GitHub contributors](https://img.shields.io/github/contributors/hariteja-01/AlgoQuest)
-![GitHub last commit](https://img.shields.io/github/last-commit/hariteja-01/AlgoQuest)
-![GitHub issues](https://img.shields.io/github/issues/hariteja-01/AlgoQuest)
-![GitHub pull requests](https://img.shields.io/github/issues-pr/hariteja-01/AlgoQuest)
 
 ---
 
@@ -336,15 +319,3 @@ If you find AlgoQuest helpful, please consider:
 💡 **Suggesting** new features
 📢 **Sharing** with fellow developers
 ☕ **Supporting** the project
-
----
-
-<div align="center">
-
-**Made with ❤️ by [Hari Teja Patnala](https://github.com/hariteja-01)**
-
-*Empowering learning through interactive visualization*
-
-[🌟 Star this repo](https://github.com/hariteja-01/AlgoQuest) • [🐛 Report Bug](https://github.com/hariteja-01/AlgoQuest/issues) • [✨ Request Feature](https://github.com/hariteja-01/AlgoQuest/issues)
-
-</div>
